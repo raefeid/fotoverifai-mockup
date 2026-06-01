@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "vite-dev",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": ["-c", "export PATH=/Users/raefeid/.nvm/versions/node/v24.14.1/bin:./node_modules/.bin:$PATH && exec node ./node_modules/vite/bin/vite.js"],
+      "port": 5173
+    }
+  ]
+}
